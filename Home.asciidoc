@@ -1,0 +1,44 @@
+# *Pre-Requisites*
+
+This document describes how to configure Google SAML with IBM BPM WebSphere Application Server.
+
+The environment used in this document is as follows:
+
+## *Operating System*
+
+Linux (Ubuntu x86_64)
+
+## *Installed products*
+
+Product List
+--------------------------------------------------------------------------------
+BPMPC                    installed
+ND                       installed
+
+Installed Product
+
+Name                  IBM Business Automation Workflow Enterprise
+Version               8.6.1.19003
+ID                    BPMPC
+Build Level           20191209-051043
+Build Date            12/9/19
+Package               com.ibm.bpm.ADV.v85_8.6.10019003.20191209_0812
+Architecture          x86-64 (64 bit)
+Installed Features    IBM Business Automation Workflow Enterprise Production License
+
+Name                  IBM WebSphere Application Server Network Deployment
+Version               8.5.5.16
+ID                    ND
+Build Level           cf161930.02
+Build Date            8/1/19
+Package               com.ibm.websphere.ND.v85_8.5.5016.20190801_0951
+Java SE Version       8
+Architecture          x86-64 (64 bit)
+Installed Features    IBM 64-bit WebSphere SDK for Java
+                      WebSphere Application Server Full Profile
+                      EJBDeploy tool for pre-EJB 3.0 modules
+                      Embeddable EJB container
+                      Stand-alone thin clients and resource adapters
+
+ 
+
